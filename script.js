@@ -391,9 +391,9 @@ document.querySelectorAll('dialog.detail-layer').forEach(dialog => {
     else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
   });
   dialog.addEventListener('click', event => { if(event.target === dialog) hideSurface(dialog); });
-  dialog.querySelectorAll('a[href="#callback"]').forEach(link => link.addEventListener('click', event => {
+  dialog.querySelectorAll('a[href="#social"]').forEach(link => link.addEventListener('click', event => {
     event.preventDefault();
-    hideSurface(dialog, {restoreFocus:false}).then(scrollToCallback);
+    hideSurface(dialog, {restoreFocus:false}).then(() => document.querySelector('#social')?.scrollIntoView({behavior:'smooth'}));
   }));
 });
 

@@ -117,7 +117,7 @@ function InstructorExperience() {
   return <div className="crew-experience">
     <div className="crew-stage">
       <div className="crew-portrait"><img ref={image} src={selected.image} alt={selected.name} style={{objectPosition:selected.focal}}/></div>
-      <div className="crew-copy"><p className="crew-role">{selected.role}</p><h3 aria-live="polite">{selected.name}</h3><p className="crew-bio">{selected.bio}</p><div className="crew-actions"><button className="crew-profile-button" aria-haspopup="dialog" aria-controls="team-dialog" onClick={open}>Об инструкторе</button><a href="#callback">Записаться на занятие</a></div></div>
+      <div className="crew-copy"><p className="crew-role">{selected.role}</p><h3 aria-live="polite">{selected.name}</h3><p className="crew-bio">{selected.bio}</p><div className="crew-actions"><button className="crew-profile-button" aria-haspopup="dialog" aria-controls="team-dialog" onClick={open}>Об инструкторе</button><a href="#social">Связаться с клубом</a></div></div>
     </div>
     <div className="crew-roster" aria-label="Выбрать инструктора">{instructors.map((person,index)=><button key={person.name} aria-pressed={index===active} onClick={()=>setActive(index)}><img src={person.image} alt="" style={{objectPosition:person.focal}}/><span><strong>{person.name}</strong><small>{person.role}</small></span></button>)}</div>
   </div>;
