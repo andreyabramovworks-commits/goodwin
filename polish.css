@@ -1325,3 +1325,7 @@ body { color:var(--ink-strong); font-family:var(--font-body); font-size:16px; fo
   .hero-photo-wrap { border-radius:24px !important; }
   .hero-visual::after { border-radius:24px; }
 }
+
+/* Keep the expanded desktop navigation and phone on one line. */
+@media (min-width:901px) { .site-header { gap:clamp(10px,1.3vw,24px); } .desktop-nav { gap:clamp(10px,1.1vw,20px); white-space:nowrap; } .header-phone { margin-left:0; white-space:nowrap; } }
+@media (min-width:901px) and (max-width:1180px) { .brand-logo { width:clamp(195px,21vw,240px); } }
